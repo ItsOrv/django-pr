@@ -37,7 +37,10 @@
     "pk" : 100,
     "fields" : {
         "username" : "normaluser",
-        "password" : "REDACTED_CREDENTIAL"
+        "password" : "REDACTED_CREDENTIAL",
+        "first_name": "Joe",
+        "last_name": "Normal",
+        "email": "joe.normal@example.com"
     }
   }
 ]
